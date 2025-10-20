@@ -1,8 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "zfvGAzC16Fc=",
+  "dgSpecHash": "F9N/ehC3dj8=",
   "success": true,
-  "projectFilePath": "C:\\Users\\yemre\\OneDrive\\Masaüstü\\patika\\DifficultLevelProjects\\ATMapp.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\yemre\\OneDrive\\Masaüstü\\patika\\DifficultLevelProjects\\BarcodeApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\yemre\\.nuget\\packages\\microsoft.win32.systemevents\\9.0.10\\microsoft.win32.systemevents.9.0.10.nupkg.sha512",
+    "C:\\Users\\yemre\\.nuget\\packages\\system.drawing.common\\9.0.10\\system.drawing.common.9.0.10.nupkg.sha512",
+    "C:\\Users\\yemre\\.nuget\\packages\\zxing.net\\0.16.10\\zxing.net.0.16.10.nupkg.sha512"
+  ],
   "logs": []
 }
