@@ -6,15 +6,15 @@
   "compilationOptions": {},
   "targets": {
     ".NETCoreApp,Version=v9.0": {
-      "VotingApp/1.0.0": {
+      "ATMapp/1.0.0": {
         "runtime": {
-          "VotingApp.dll": {}
+          "ATMapp.dll": {}
         }
       }
     }
   },
   "libraries": {
-    "VotingApp/1.0.0": {
+    "ATMapp/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

@@ -14,9 +14,9 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\yemre\\OneDrive\\Masaüstü\\patika\\DifficultLevelProjects\\VotingApp.csproj",
-      "projectName": "VotingApp",
-      "projectPath": "C:\\Users\\yemre\\OneDrive\\Masaüstü\\patika\\DifficultLevelProjects\\VotingApp.csproj",
+      "projectUniqueName": "C:\\Users\\yemre\\OneDrive\\Masaüstü\\patika\\DifficultLevelProjects\\ATMapp.csproj",
+      "projectName": "ATMapp",
+      "projectPath": "C:\\Users\\yemre\\OneDrive\\Masaüstü\\patika\\DifficultLevelProjects\\ATMapp.csproj",
       "packagesPath": "C:\\Users\\yemre\\.nuget\\packages\\",
       "outputPath": "C:\\Users\\yemre\\OneDrive\\Masaüstü\\patika\\DifficultLevelProjects\\obj\\",
       "projectStyle": "PackageReference",

@@ -1,4 +1,4 @@
-﻿using VotingApp.Services;
+﻿using ATMApp.Services;
 
 namespace VotingApp;
 
@@ -6,10 +6,7 @@ internal class Program
 {
     static void Main(string[] args)
     {
-        var userService = new UserService();
-        var votingService = new VotingService(userService);
-
-        Console.WriteLine("🎉 Welcome to the Voting Application!");
-        votingService.StartVoting();
+        var atm = new ATMService();
+        atm.Start();
     }
 }
