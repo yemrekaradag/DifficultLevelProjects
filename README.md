@@ -4,11 +4,11 @@ This repository contains **three advanced-level C# console applications**, each 
 
 #### 📁 Available Projects
 
-| # | Project Name | Description |
-|---|---------------|--------------|
-| 1 | **Voting App** | A console-based voting system that allows users to cast votes for candidates, count results, and prevent duplicate voting. Includes validation and summary reporting features. |
-| 2 | **ATM App** | Simulates ATM operations like balance inquiry, deposit, and withdrawal. Implements input validation, authentication, and transaction logic. |
-| 3 | **Barcode App** | Generates and reads barcodes using the **ZXing.Net** library. Supports saving barcode images and decoding them back from files. Demonstrates usage of external NuGet packages in console applications. |
+| # | Project Name | `Branch` | Description |
+|---|--------------|--------|--------------
+| 1 | **Voting App** | `voting-app` | A console-based voting system that allows users to cast votes for candidates, count results, and prevent duplicate voting. Includes validation and summary reporting features. |
+| 2 | **ATM App** | `atm-app` | Simulates ATM operations like balance inquiry, deposit, and withdrawal. Implements input validation, authentication, and transaction logic. |
+| 3 | **Barcode App** | `barcode-app` | Generates and reads barcodes using the **ZXing.Net** library. Supports saving barcode images and decoding them back from files. Demonstrates usage of external NuGet packages in console applications. |
 
 ---
 
